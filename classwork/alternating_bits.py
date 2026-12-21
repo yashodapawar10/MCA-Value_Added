@@ -1,4 +1,4 @@
-#lc 693-Binary numbers with alternating bits
+#lc 693-Binary number with alternating bits
 class Solution:
     def hasAlternatingBits(self, n: int) -> bool:
         x=n^(n>>1)
